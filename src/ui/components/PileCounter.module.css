@@ -1,0 +1,88 @@
+.wrap {
+  display: flex;
+  gap: var(--space-6);
+  align-items: flex-start;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.stack {
+  position: relative;
+  width: 44px;
+  height: calc(44px * 1.36);
+  margin-bottom: var(--space-1);
+}
+
+.tileBack {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  background:
+    linear-gradient(155deg, var(--color-jade) 0%, var(--color-jade-dim) 100%);
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.09),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.3),
+    0 3px 8px rgba(0, 0, 0, 0.35);
+  transform: translate(calc(var(--i, 0) * 3px), calc(var(--i, 0) * -4px));
+  z-index: var(--i, 0);
+}
+
+.tileBack::after {
+  content: '';
+  position: absolute;
+  inset: 28%;
+  border: 1px solid rgba(198, 162, 77, 0.4);
+  border-radius: 2px;
+  transform: rotate(45deg);
+}
+
+.item[data-variant='discard'] .tileBack {
+  background: linear-gradient(155deg, var(--color-jade-dim), #24473a);
+  transform:
+    translate(calc(var(--i, 0) * 3px), calc(var(--i, 0) * -4px))
+    rotate(calc(var(--i, 0) * -3deg));
+}
+
+.item[data-variant='discard'] .tileBack::after {
+  border-color: rgba(198, 162, 77, 0.22);
+}
+
+.stackEmpty {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  border: 1px dashed rgba(198, 162, 77, 0.25);
+}
+
+.label {
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted-text);
+}
+
+.countTrack {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: 2.5rem;
+  height: 1.4rem;
+}
+
+.count {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  color: var(--color-bone);
+}

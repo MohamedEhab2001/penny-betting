@@ -1,0 +1,40 @@
+:root {
+  --color-ink: #12201c;
+  --color-panel: #1b2e27;
+  --color-panel-raised: #223a31;
+  --color-bone: #efe7d3;
+  --color-bone-dim: #d9cfb4;
+  --color-brass: #c6a24d;
+  --color-brass-dim: #8f7434;
+  --color-lacquer: #a6303a;
+  --color-lacquer-dim: #7a2229;
+  --color-jade: #4c8b6e;
+  --color-jade-dim: #386550;
+  --color-ink-text: #211c15;
+  --color-bone-text: #efe7d3;
+  --color-muted-text: #a9b8ae;
+
+  --font-display: 'Fraunces', georgia, serif;
+  --font-ui: 'Schibsted Grotesk', system-ui, sans-serif;
+  --font-mono: 'Spline Sans Mono', 'Courier New', monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-tile: 10px;
+  --radius-panel: 16px;
+  --radius-pill: 999px;
+
+  --shadow-tile-engrave: inset 0 1px 3px rgba(0, 0, 0, 0.35), 0 1px 0 rgba(255, 255, 255, 0.08);
+  --shadow-panel: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-lift: 0 6px 16px rgba(0, 0, 0, 0.35);
+
+  --ease-deal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-tick: linear;
+}

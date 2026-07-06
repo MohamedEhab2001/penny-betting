@@ -1,0 +1,37 @@
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-4);
+}
+
+.button {
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  color: var(--color-bone);
+  box-shadow: var(--shadow-lift);
+  transition: transform 0.15s var(--ease-deal), filter 0.15s;
+}
+
+.button:hover {
+  filter: brightness(1.1);
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.higher {
+  background: var(--color-jade);
+  border-color: var(--color-jade-dim);
+}
+
+.lower {
+  background: var(--color-lacquer);
+  border-color: var(--color-lacquer-dim);
+}
